@@ -44,7 +44,7 @@ local CONFIG = {
 	MachineFillTransparency = 0.5,
 	MachineOutlineTransparency = 0,
 
-	Key = "discordggreceb",
+	Key = "opi",
 
 	ResidenceFile = "Residences.txt",
 	ResidenceCache = "Residences_cache.json",
